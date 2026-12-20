@@ -12,7 +12,7 @@ body {
 
 .card {
   width: 30%;
-  padding: 25px;
+  padding: 30px;
   text-align: center;
   background-color: white;
   border-radius: 15px;
@@ -22,7 +22,7 @@ body {
 .circle {
   width: 115px;
   height: 115px;
-  background-color: #0878ed;
+  background-color: #165190;
   color: white;
   border-radius: 50%;
   margin: 0 auto 15px;
@@ -39,7 +39,7 @@ h2 {
 }
 
 p {
-  color: gray;
+  color: #555;
   font-size: 17px;
   margin: 8px 0;
 }
